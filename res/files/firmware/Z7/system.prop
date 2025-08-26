@@ -1,0 +1,6 @@
+ro.build.type=userdebug
+ro.product.current.softversion=2.3.5
+ro.product.jenkins.number=2029
+ro.build.date.utc=1713843755
+ro.build.date=2024年 04月 23日 星期二 11:42:35 CST
+ro.product.codebranch=origin/I25/V2.3.5

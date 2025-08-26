@@ -1,0 +1,7 @@
+id=recover_system_info
+name=恢复系统信息
+author=真的啥也不是啊
+version=1.0.0
+description=通过脚本生成的恢复系统重要信息的模块
+versionCode=1000
+minMagisk=1600

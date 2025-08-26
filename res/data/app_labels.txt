@@ -1,0 +1,2 @@
+//用来记录解析过的软件名的，不要删了
+com.xtc.i3launches=olderLauncher

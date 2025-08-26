@@ -1,0 +1,5 @@
+name=一键打包main
+author=真的啥也不是啊
+version=1.0.0
+force_start_mode=3
+description=也是懒得手动敲指令打包搞的

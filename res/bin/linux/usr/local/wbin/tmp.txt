@@ -1,0 +1,895 @@
+Version 2.16
+Downloading flash programmer: C:\Users\ljy09\Desktop\????????-1.1.6\res\files\firmware\prog_emmc_firehose_8937_ddr_hisen.mbn
+Successfully open flash programmer to write: C:\Users\ljy09\Desktop\????????-1.1.6\res\files\firmware\prog_emmc_firehose_8937_ddr_hisen.mbn
+Waiting for flash programmer to boot
+
+Programming device using SECTOR_SIZE=512
+
+<?xml version = "1.0" ?><data><configure MemoryName="emmc" ZLPAwareHost="1" SkipStorageInit="0" SkipWrite="0" MaxPayloadSizeToTargetInBytes="1048576"/></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="logbuf@0x08071320 fh@0x0806E188" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" MinVersionSupported="1" MemoryName="eMMC" MaxPayloadSizeFromTargetInBytes="4096" MaxPayloadSizeToTargetInBytes="1048576" MaxPayloadSizeToTargetInBytesSupported="1048576" MaxXMLSizeInBytes="4096" Version="1" TargetName="8937" /></data>
+Using 99 bytes from mbuffer
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="logbuf@0x08071320 fh@0x0806E188" /></data>me="eMMC" MaxPayloadSizeFromTargetInBytes="4096" MaxPayloadSizeToTargetInBytes="1048576" MaxPayloadSizeToTargetInBytesSupported="1048576" MaxXMLSizeInBytes="4096" Version="1" TargetName="8937" /></data>
+Connected to flash programmer, starting download
+<?xml version="1.0" ?><data>
+<read SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1" physical_partition_number="0" start_sector="1"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 1
+Downloaded raw image at speed 512 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 0" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<read SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="32" physical_partition_number="0" start_sector="2"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 32
+Downloaded raw image at speed 16384 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 0" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6030352"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6030352, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6030360" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6030360"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6030360, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6030368" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="6030368"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6030368, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 19272 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6031640" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="6031640"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6031640, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6031656" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="3960" physical_partition_number="0" start_sector="6031656"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6031656, num 3960" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 2027520Sectors remaining 978944
+Downloaded raw image size 2027520 at speed 21063 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6035616" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="736" physical_partition_number="0" start_sector="6035616"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6035616, num 736" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 376832
+Downloaded raw image size 376832 at speed 11500 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6036352" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="696" physical_partition_number="0" start_sector="6036352"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6036352, num 696" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 356352
+Downloaded raw image size 356352 at speed 20470 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6037048" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="2008" physical_partition_number="0" start_sector="6037048"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6037048, num 2008" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 1028096
+Downloaded raw image size 1028096 at speed 20916 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6039056" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="3880" physical_partition_number="0" start_sector="6039056"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6039056, num 3880" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 1986560Sectors remaining 937984
+Downloaded raw image size 1986560 at speed 20638 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6042936" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="14304" physical_partition_number="0" start_sector="6042936"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6042936, num 14304" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 7323648Sectors remaining 6275072Sectors remaining 5226496Sectors remaining 4177920Sectors remaining 3129344Sectors remaining 2080768Sectors remaining 1032192
+Downloaded raw image size 7323648 at speed 18291 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6057240" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="6264" physical_partition_number="0" start_sector="6057240"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6057240, num 6264" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 3207168Sectors remaining 2158592Sectors remaining 1110016Sectors remaining 61440
+Downloaded raw image size 3207168 at speed 18104 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6063504" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="228992" physical_partition_number="0" start_sector="6063504"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6063504, num 228992" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 117243904Sectors remaining 116195328Sectors remaining 115146752Sectors remaining 114098176Sectors remaining 113049600Sectors remaining 112001024Sectors remaining 110952448Sectors remaining 109903872Sectors remaining 108855296Sectors remaining 107806720Sectors remaining 106758144Sectors remaining 105709568Sectors remaining 104660992Sectors remaining 103612416Sectors remaining 102563840Sectors remaining 101515264Sectors remaining 100466688Sectors remaining 99418112Sectors remaining 98369536Sectors remaining 97320960Sectors remaining 96272384Sectors remaining 95223808Sectors remaining 94175232Sectors remaining 93126656Sectors remaining 92078080Sectors remaining 91029504Sectors remaining 89980928Sectors remaining 88932352Sectors remaining 87883776Sectors remaining 86835200Sectors remaining 85786624Sectors remaining 84738048Sectors remaining 83689472Sectors remaining 82640896Sectors remaining 81592320Sectors remaining 80543744Sectors remaining 79495168Sectors remaining 78446592Sectors remaining 77398016Sectors remaining 76349440Sectors remaining 75300864Sectors remaining 74252288Sectors remaining 73203712Sectors remaining 72155136Sectors remaining 71106560Sectors remaining 70057984Sectors remaining 69009408Sectors remaining 67960832Sectors remaining 66912256Sectors remaining 65863680Sectors remaining 64815104Sectors remaining 63766528Sectors remaining 62717952Sectors remaining 61669376Sectors remaining 60620800Sectors remaining 59572224Sectors remaining 58523648Sectors remaining 57475072Sectors remaining 56426496Sectors remaining 55377920Sectors remaining 54329344Sectors remaining 53280768Sectors remaining 52232192Sectors remaining 51183616Sectors remaining 50135040Sectors remaining 49086464Sectors remaining 48037888Sectors remaining 46989312Sectors remaining 45940736Sectors remaining 44892160Sectors remaining 43843584Sectors remaining 42795008Sectors remaining 41746432Sectors remaining 40697856Sectors remaining 39649280Sectors remaining 38600704Sectors remaining 37552128Sectors remaining 36503552Sectors remaining 35454976Sectors remaining 34406400Sectors remaining 33357824Sectors remaining 32309248Sectors remaining 31260672Sectors remaining 30212096Sectors remaining 29163520Sectors remaining 28114944Sectors remaining 27066368Sectors remaining 26017792Sectors remaining 24969216Sectors remaining 23920640Sectors remaining 22872064Sectors remaining 21823488Sectors remaining 20774912Sectors remaining 19726336Sectors remaining 18677760Sectors remaining 17629184Sectors remaining 16580608Sectors remaining 15532032Sectors remaining 14483456Sectors remaining 13434880Sectors remaining 12386304Sectors remaining 11337728Sectors remaining 10289152Sectors remaining 9240576Sectors remaining 8192000Sectors remaining 7143424Sectors remaining 6094848Sectors remaining 5046272Sectors remaining 3997696Sectors remaining 2949120Sectors remaining 1900544Sectors remaining 851968
+Downloaded raw image size 117243904 at speed 17319 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6292496" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6292496"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6292496, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6292504" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6292504"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6292504, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6292512" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="6292512"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6292512, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 19875 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6293784" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="6293784"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6293784, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6293800" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="260840" physical_partition_number="0" start_sector="6293800"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6293800, num 260840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 133550080Sectors remaining 132501504Sectors remaining 131452928Sectors remaining 130404352Sectors remaining 129355776Sectors remaining 128307200Sectors remaining 127258624Sectors remaining 126210048Sectors remaining 125161472Sectors remaining 124112896Sectors remaining 123064320Sectors remaining 122015744Sectors remaining 120967168Sectors remaining 119918592Sectors remaining 118870016Sectors remaining 117821440Sectors remaining 116772864Sectors remaining 115724288Sectors remaining 114675712Sectors remaining 113627136Sectors remaining 112578560Sectors remaining 111529984Sectors remaining 110481408Sectors remaining 109432832Sectors remaining 108384256Sectors remaining 107335680Sectors remaining 106287104Sectors remaining 105238528Sectors remaining 104189952Sectors remaining 103141376Sectors remaining 102092800Sectors remaining 101044224Sectors remaining 99995648Sectors remaining 98947072Sectors remaining 97898496Sectors remaining 96849920Sectors remaining 95801344Sectors remaining 94752768Sectors remaining 93704192Sectors remaining 92655616Sectors remaining 91607040Sectors remaining 90558464Sectors remaining 89509888Sectors remaining 88461312Sectors remaining 87412736Sectors remaining 86364160Sectors remaining 85315584Sectors remaining 84267008Sectors remaining 83218432Sectors remaining 82169856Sectors remaining 81121280Sectors remaining 80072704Sectors remaining 79024128Sectors remaining 77975552Sectors remaining 76926976Sectors remaining 75878400Sectors remaining 74829824Sectors remaining 73781248Sectors remaining 72732672Sectors remaining 71684096Sectors remaining 70635520Sectors remaining 69586944Sectors remaining 68538368Sectors remaining 67489792Sectors remaining 66441216Sectors remaining 65392640Sectors remaining 64344064Sectors remaining 63295488Sectors remaining 62246912Sectors remaining 61198336Sectors remaining 60149760Sectors remaining 59101184Sectors remaining 58052608Sectors remaining 57004032Sectors remaining 55955456Sectors remaining 54906880Sectors remaining 53858304Sectors remaining 52809728Sectors remaining 51761152Sectors remaining 50712576Sectors remaining 49664000Sectors remaining 48615424Sectors remaining 47566848Sectors remaining 46518272Sectors remaining 45469696Sectors remaining 44421120Sectors remaining 43372544Sectors remaining 42323968Sectors remaining 41275392Sectors remaining 40226816Sectors remaining 39178240Sectors remaining 38129664Sectors remaining 37081088Sectors remaining 36032512Sectors remaining 34983936Sectors remaining 33935360Sectors remaining 32886784Sectors remaining 31838208Sectors remaining 30789632Sectors remaining 29741056Sectors remaining 28692480Sectors remaining 27643904Sectors remaining 26595328Sectors remaining 25546752Sectors remaining 24498176Sectors remaining 23449600Sectors remaining 22401024Sectors remaining 21352448Sectors remaining 20303872Sectors remaining 19255296Sectors remaining 18206720Sectors remaining 17158144Sectors remaining 16109568Sectors remaining 15060992Sectors remaining 14012416Sectors remaining 12963840Sectors remaining 11915264Sectors remaining 10866688Sectors remaining 9818112Sectors remaining 8769536Sectors remaining 7720960Sectors remaining 6672384Sectors remaining 5623808Sectors remaining 4575232Sectors remaining 3526656Sectors remaining 2478080Sectors remaining 1429504Sectors remaining 380928
+Downloaded raw image size 133550080 at speed 18544 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6554640" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="6554640"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6554640, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6554656" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="6554656"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6554656, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 14361 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6816784" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6816784"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6816784, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6816792" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="6816792"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6816792, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6816800" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="6816800"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6816800, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 19875 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6818072" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="6818072"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6818072, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 6818088" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="260840" physical_partition_number="0" start_sector="6818088"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 6818088, num 260840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 133550080Sectors remaining 132501504Sectors remaining 131452928Sectors remaining 130404352Sectors remaining 129355776Sectors remaining 128307200Sectors remaining 127258624Sectors remaining 126210048Sectors remaining 125161472Sectors remaining 124112896Sectors remaining 123064320Sectors remaining 122015744Sectors remaining 120967168Sectors remaining 119918592Sectors remaining 118870016Sectors remaining 117821440Sectors remaining 116772864Sectors remaining 115724288Sectors remaining 114675712Sectors remaining 113627136Sectors remaining 112578560Sectors remaining 111529984Sectors remaining 110481408Sectors remaining 109432832Sectors remaining 108384256Sectors remaining 107335680Sectors remaining 106287104Sectors remaining 105238528Sectors remaining 104189952Sectors remaining 103141376Sectors remaining 102092800Sectors remaining 101044224Sectors remaining 99995648Sectors remaining 98947072Sectors remaining 97898496Sectors remaining 96849920Sectors remaining 95801344Sectors remaining 94752768Sectors remaining 93704192Sectors remaining 92655616Sectors remaining 91607040Sectors remaining 90558464Sectors remaining 89509888Sectors remaining 88461312Sectors remaining 87412736Sectors remaining 86364160Sectors remaining 85315584Sectors remaining 84267008Sectors remaining 83218432Sectors remaining 82169856Sectors remaining 81121280Sectors remaining 80072704Sectors remaining 79024128Sectors remaining 77975552Sectors remaining 76926976Sectors remaining 75878400Sectors remaining 74829824Sectors remaining 73781248Sectors remaining 72732672Sectors remaining 71684096Sectors remaining 70635520Sectors remaining 69586944Sectors remaining 68538368Sectors remaining 67489792Sectors remaining 66441216Sectors remaining 65392640Sectors remaining 64344064Sectors remaining 63295488Sectors remaining 62246912Sectors remaining 61198336Sectors remaining 60149760Sectors remaining 59101184Sectors remaining 58052608Sectors remaining 57004032Sectors remaining 55955456Sectors remaining 54906880Sectors remaining 53858304Sectors remaining 52809728Sectors remaining 51761152Sectors remaining 50712576Sectors remaining 49664000Sectors remaining 48615424Sectors remaining 47566848Sectors remaining 46518272Sectors remaining 45469696Sectors remaining 44421120Sectors remaining 43372544Sectors remaining 42323968Sectors remaining 41275392Sectors remaining 40226816Sectors remaining 39178240Sectors remaining 38129664Sectors remaining 37081088Sectors remaining 36032512Sectors remaining 34983936Sectors remaining 33935360Sectors remaining 32886784Sectors remaining 31838208Sectors remaining 30789632Sectors remaining 29741056Sectors remaining 28692480Sectors remaining 27643904Sectors remaining 26595328Sectors remaining 25546752Sectors remaining 24498176Sectors remaining 23449600Sectors remaining 22401024Sectors remaining 21352448Sectors remaining 20303872Sectors remaining 19255296Sectors remaining 18206720Sectors remaining 17158144Sectors remaining 16109568Sectors remaining 15060992Sectors remaining 14012416Sectors remaining 12963840Sectors remaining 11915264Sectors remaining 10866688Sectors remaining 9818112Sectors remaining 8769536Sectors remaining 7720960Sectors remaining 6672384Sectors remaining 5623808Sectors remaining 4575232Sectors remaining 3526656Sectors remaining 2478080Sectors remaining 1429504Sectors remaining 380928
+Downloaded raw image size 133550080 at speed 17459 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7078928" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="7078928"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7078928, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7078944" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="7078944"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7078944, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18556 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7341072" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="7341072"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7341072, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7341080" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="7341080"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7341080, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7341088" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="7341088"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7341088, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 19272 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7342360" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="7342360"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7342360, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7342376" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="260840" physical_partition_number="0" start_sector="7342376"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7342376, num 260840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 133550080Sectors remaining 132501504Sectors remaining 131452928Sectors remaining 130404352Sectors remaining 129355776Sectors remaining 128307200Sectors remaining 127258624Sectors remaining 126210048Sectors remaining 125161472Sectors remaining 124112896Sectors remaining 123064320Sectors remaining 122015744Sectors remaining 120967168Sectors remaining 119918592Sectors remaining 118870016Sectors remaining 117821440Sectors remaining 116772864Sectors remaining 115724288Sectors remaining 114675712Sectors remaining 113627136Sectors remaining 112578560Sectors remaining 111529984Sectors remaining 110481408Sectors remaining 109432832Sectors remaining 108384256Sectors remaining 107335680Sectors remaining 106287104Sectors remaining 105238528Sectors remaining 104189952Sectors remaining 103141376Sectors remaining 102092800Sectors remaining 101044224Sectors remaining 99995648Sectors remaining 98947072Sectors remaining 97898496Sectors remaining 96849920Sectors remaining 95801344Sectors remaining 94752768Sectors remaining 93704192Sectors remaining 92655616Sectors remaining 91607040Sectors remaining 90558464Sectors remaining 89509888Sectors remaining 88461312Sectors remaining 87412736Sectors remaining 86364160Sectors remaining 85315584Sectors remaining 84267008Sectors remaining 83218432Sectors remaining 82169856Sectors remaining 81121280Sectors remaining 80072704Sectors remaining 79024128Sectors remaining 77975552Sectors remaining 76926976Sectors remaining 75878400Sectors remaining 74829824Sectors remaining 73781248Sectors remaining 72732672Sectors remaining 71684096Sectors remaining 70635520Sectors remaining 69586944Sectors remaining 68538368Sectors remaining 67489792Sectors remaining 66441216Sectors remaining 65392640Sectors remaining 64344064Sectors remaining 63295488Sectors remaining 62246912Sectors remaining 61198336Sectors remaining 60149760Sectors remaining 59101184Sectors remaining 58052608Sectors remaining 57004032Sectors remaining 55955456Sectors remaining 54906880Sectors remaining 53858304Sectors remaining 52809728Sectors remaining 51761152Sectors remaining 50712576Sectors remaining 49664000Sectors remaining 48615424Sectors remaining 47566848Sectors remaining 46518272Sectors remaining 45469696Sectors remaining 44421120Sectors remaining 43372544Sectors remaining 42323968Sectors remaining 41275392Sectors remaining 40226816Sectors remaining 39178240Sectors remaining 38129664Sectors remaining 37081088Sectors remaining 36032512Sectors remaining 34983936Sectors remaining 33935360Sectors remaining 32886784Sectors remaining 31838208Sectors remaining 30789632Sectors remaining 29741056Sectors remaining 28692480Sectors remaining 27643904Sectors remaining 26595328Sectors remaining 25546752Sectors remaining 24498176Sectors remaining 23449600Sectors remaining 22401024Sectors remaining 21352448Sectors remaining 20303872Sectors remaining 19255296Sectors remaining 18206720Sectors remaining 17158144Sectors remaining 16109568Sectors remaining 15060992Sectors remaining 14012416Sectors remaining 12963840Sectors remaining 11915264Sectors remaining 10866688Sectors remaining 9818112Sectors remaining 8769536Sectors remaining 7720960Sectors remaining 6672384Sectors remaining 5623808Sectors remaining 4575232Sectors remaining 3526656Sectors remaining 2478080Sectors remaining 1429504Sectors remaining 380928
+Downloaded raw image size 133550080 at speed 18546 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7603216" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="7603216"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7603216, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7603232" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="7603232"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7603232, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18553 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7865360" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="7865360"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7865360, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7865368" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="7865368"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7865368, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7865376" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="7865376"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7865376, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 19875 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7866648" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="7866648"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7866648, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 7866664" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="260840" physical_partition_number="0" start_sector="7866664"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 7866664, num 260840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 133550080Sectors remaining 132501504Sectors remaining 131452928Sectors remaining 130404352Sectors remaining 129355776Sectors remaining 128307200Sectors remaining 127258624Sectors remaining 126210048Sectors remaining 125161472Sectors remaining 124112896Sectors remaining 123064320Sectors remaining 122015744Sectors remaining 120967168Sectors remaining 119918592Sectors remaining 118870016Sectors remaining 117821440Sectors remaining 116772864Sectors remaining 115724288Sectors remaining 114675712Sectors remaining 113627136Sectors remaining 112578560Sectors remaining 111529984Sectors remaining 110481408Sectors remaining 109432832Sectors remaining 108384256Sectors remaining 107335680Sectors remaining 106287104Sectors remaining 105238528Sectors remaining 104189952Sectors remaining 103141376Sectors remaining 102092800Sectors remaining 101044224Sectors remaining 99995648Sectors remaining 98947072Sectors remaining 97898496Sectors remaining 96849920Sectors remaining 95801344Sectors remaining 94752768Sectors remaining 93704192Sectors remaining 92655616Sectors remaining 91607040Sectors remaining 90558464Sectors remaining 89509888Sectors remaining 88461312Sectors remaining 87412736Sectors remaining 86364160Sectors remaining 85315584Sectors remaining 84267008Sectors remaining 83218432Sectors remaining 82169856Sectors remaining 81121280Sectors remaining 80072704Sectors remaining 79024128Sectors remaining 77975552Sectors remaining 76926976Sectors remaining 75878400Sectors remaining 74829824Sectors remaining 73781248Sectors remaining 72732672Sectors remaining 71684096Sectors remaining 70635520Sectors remaining 69586944Sectors remaining 68538368Sectors remaining 67489792Sectors remaining 66441216Sectors remaining 65392640Sectors remaining 64344064Sectors remaining 63295488Sectors remaining 62246912Sectors remaining 61198336Sectors remaining 60149760Sectors remaining 59101184Sectors remaining 58052608Sectors remaining 57004032Sectors remaining 55955456Sectors remaining 54906880Sectors remaining 53858304Sectors remaining 52809728Sectors remaining 51761152Sectors remaining 50712576Sectors remaining 49664000Sectors remaining 48615424Sectors remaining 47566848Sectors remaining 46518272Sectors remaining 45469696Sectors remaining 44421120Sectors remaining 43372544Sectors remaining 42323968Sectors remaining 41275392Sectors remaining 40226816Sectors remaining 39178240Sectors remaining 38129664Sectors remaining 37081088Sectors remaining 36032512Sectors remaining 34983936Sectors remaining 33935360Sectors remaining 32886784Sectors remaining 31838208Sectors remaining 30789632Sectors remaining 29741056Sectors remaining 28692480Sectors remaining 27643904Sectors remaining 26595328Sectors remaining 25546752Sectors remaining 24498176Sectors remaining 23449600Sectors remaining 22401024Sectors remaining 21352448Sectors remaining 20303872Sectors remaining 19255296Sectors remaining 18206720Sectors remaining 17158144Sectors remaining 16109568Sectors remaining 15060992Sectors remaining 14012416Sectors remaining 12963840Sectors remaining 11915264Sectors remaining 10866688Sectors remaining 9818112Sectors remaining 8769536Sectors remaining 7720960Sectors remaining 6672384Sectors remaining 5623808Sectors remaining 4575232Sectors remaining 3526656Sectors remaining 2478080Sectors remaining 1429504Sectors remaining 380928
+Downloaded raw image size 133550080 at speed 17534 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8127504" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="8127504"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8127504, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8127520" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="8127520"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8127520, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 16285 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8389648" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="8389648"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8389648, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8389656" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="8389656"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8389656, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8389664" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1272" physical_partition_number="0" start_sector="8389664"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8389664, num 1272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 651264
+Downloaded raw image size 651264 at speed 13250 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8390936" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="8390936"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8390936, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8390952" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="260840" physical_partition_number="0" start_sector="8390952"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8390952, num 260840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 133550080Sectors remaining 132501504Sectors remaining 131452928Sectors remaining 130404352Sectors remaining 129355776Sectors remaining 128307200Sectors remaining 127258624Sectors remaining 126210048Sectors remaining 125161472Sectors remaining 124112896Sectors remaining 123064320Sectors remaining 122015744Sectors remaining 120967168Sectors remaining 119918592Sectors remaining 118870016Sectors remaining 117821440Sectors remaining 116772864Sectors remaining 115724288Sectors remaining 114675712Sectors remaining 113627136Sectors remaining 112578560Sectors remaining 111529984Sectors remaining 110481408Sectors remaining 109432832Sectors remaining 108384256Sectors remaining 107335680Sectors remaining 106287104Sectors remaining 105238528Sectors remaining 104189952Sectors remaining 103141376Sectors remaining 102092800Sectors remaining 101044224Sectors remaining 99995648Sectors remaining 98947072Sectors remaining 97898496Sectors remaining 96849920Sectors remaining 95801344Sectors remaining 94752768Sectors remaining 93704192Sectors remaining 92655616Sectors remaining 91607040Sectors remaining 90558464Sectors remaining 89509888Sectors remaining 88461312Sectors remaining 87412736Sectors remaining 86364160Sectors remaining 85315584Sectors remaining 84267008Sectors remaining 83218432Sectors remaining 82169856Sectors remaining 81121280Sectors remaining 80072704Sectors remaining 79024128Sectors remaining 77975552Sectors remaining 76926976Sectors remaining 75878400Sectors remaining 74829824Sectors remaining 73781248Sectors remaining 72732672Sectors remaining 71684096Sectors remaining 70635520Sectors remaining 69586944Sectors remaining 68538368Sectors remaining 67489792Sectors remaining 66441216Sectors remaining 65392640Sectors remaining 64344064Sectors remaining 63295488Sectors remaining 62246912Sectors remaining 61198336Sectors remaining 60149760Sectors remaining 59101184Sectors remaining 58052608Sectors remaining 57004032Sectors remaining 55955456Sectors remaining 54906880Sectors remaining 53858304Sectors remaining 52809728Sectors remaining 51761152Sectors remaining 50712576Sectors remaining 49664000Sectors remaining 48615424Sectors remaining 47566848Sectors remaining 46518272Sectors remaining 45469696Sectors remaining 44421120Sectors remaining 43372544Sectors remaining 42323968Sectors remaining 41275392Sectors remaining 40226816Sectors remaining 39178240Sectors remaining 38129664Sectors remaining 37081088Sectors remaining 36032512Sectors remaining 34983936Sectors remaining 33935360Sectors remaining 32886784Sectors remaining 31838208Sectors remaining 30789632Sectors remaining 29741056Sectors remaining 28692480Sectors remaining 27643904Sectors remaining 26595328Sectors remaining 25546752Sectors remaining 24498176Sectors remaining 23449600Sectors remaining 22401024Sectors remaining 21352448Sectors remaining 20303872Sectors remaining 19255296Sectors remaining 18206720Sectors remaining 17158144Sectors remaining 16109568Sectors remaining 15060992Sectors remaining 14012416Sectors remaining 12963840Sectors remaining 11915264Sectors remaining 10866688Sectors remaining 9818112Sectors remaining 8769536Sectors remaining 7720960Sectors remaining 6672384Sectors remaining 5623808Sectors remaining 4575232Sectors remaining 3526656Sectors remaining 2478080Sectors remaining 1429504Sectors remaining 380928
+Downloaded raw image size 133550080 at speed 16205 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8651792" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="8651792"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8651792, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8651808" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="8651808"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8651808, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 16252 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8913936" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="8913936"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8913936, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 8913952" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="8913952"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 8913952, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 16413 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9176080" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="9176080"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9176080, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9176096" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="9176096"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9176096, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 13105 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9438224" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="9438224"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9438224, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9438240" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="9438240"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9438240, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 16944 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9700368" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="9700368"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9700368, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9700384" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="9700384"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9700384, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18233 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9962512" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="9962512"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9962512, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 9962528" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="9962528"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 9962528, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18472 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10224656" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="10224656"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10224656, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10224672" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="10224672"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10224672, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 17152 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10486800" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="10486800"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10486800, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10486816" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="10486816"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10486816, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18553 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10748944" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="10748944"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10748944, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 10748960" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="262128" physical_partition_number="0" start_sector="10748960"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 10748960, num 262128" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 134209536Sectors remaining 133160960Sectors remaining 132112384Sectors remaining 131063808Sectors remaining 130015232Sectors remaining 128966656Sectors remaining 127918080Sectors remaining 126869504Sectors remaining 125820928Sectors remaining 124772352Sectors remaining 123723776Sectors remaining 122675200Sectors remaining 121626624Sectors remaining 120578048Sectors remaining 119529472Sectors remaining 118480896Sectors remaining 117432320Sectors remaining 116383744Sectors remaining 115335168Sectors remaining 114286592Sectors remaining 113238016Sectors remaining 112189440Sectors remaining 111140864Sectors remaining 110092288Sectors remaining 109043712Sectors remaining 107995136Sectors remaining 106946560Sectors remaining 105897984Sectors remaining 104849408Sectors remaining 103800832Sectors remaining 102752256Sectors remaining 101703680Sectors remaining 100655104Sectors remaining 99606528Sectors remaining 98557952Sectors remaining 97509376Sectors remaining 96460800Sectors remaining 95412224Sectors remaining 94363648Sectors remaining 93315072Sectors remaining 92266496Sectors remaining 91217920Sectors remaining 90169344Sectors remaining 89120768Sectors remaining 88072192Sectors remaining 87023616Sectors remaining 85975040Sectors remaining 84926464Sectors remaining 83877888Sectors remaining 82829312Sectors remaining 81780736Sectors remaining 80732160Sectors remaining 79683584Sectors remaining 78635008Sectors remaining 77586432Sectors remaining 76537856Sectors remaining 75489280Sectors remaining 74440704Sectors remaining 73392128Sectors remaining 72343552Sectors remaining 71294976Sectors remaining 70246400Sectors remaining 69197824Sectors remaining 68149248Sectors remaining 67100672Sectors remaining 66052096Sectors remaining 65003520Sectors remaining 63954944Sectors remaining 62906368Sectors remaining 61857792Sectors remaining 60809216Sectors remaining 59760640Sectors remaining 58712064Sectors remaining 57663488Sectors remaining 56614912Sectors remaining 55566336Sectors remaining 54517760Sectors remaining 53469184Sectors remaining 52420608Sectors remaining 51372032Sectors remaining 50323456Sectors remaining 49274880Sectors remaining 48226304Sectors remaining 47177728Sectors remaining 46129152Sectors remaining 45080576Sectors remaining 44032000Sectors remaining 42983424Sectors remaining 41934848Sectors remaining 40886272Sectors remaining 39837696Sectors remaining 38789120Sectors remaining 37740544Sectors remaining 36691968Sectors remaining 35643392Sectors remaining 34594816Sectors remaining 33546240Sectors remaining 32497664Sectors remaining 31449088Sectors remaining 30400512Sectors remaining 29351936Sectors remaining 28303360Sectors remaining 27254784Sectors remaining 26206208Sectors remaining 25157632Sectors remaining 24109056Sectors remaining 23060480Sectors remaining 22011904Sectors remaining 20963328Sectors remaining 19914752Sectors remaining 18866176Sectors remaining 17817600Sectors remaining 16769024Sectors remaining 15720448Sectors remaining 14671872Sectors remaining 13623296Sectors remaining 12574720Sectors remaining 11526144Sectors remaining 10477568Sectors remaining 9428992Sectors remaining 8380416Sectors remaining 7331840Sectors remaining 6283264Sectors remaining 5234688Sectors remaining 4186112Sectors remaining 3137536Sectors remaining 2088960Sectors remaining 1040384
+Downloaded raw image size 134209536 at speed 18553 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11011088" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="11011088"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11011088, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 8000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11011104" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="3960" physical_partition_number="0" start_sector="11011104"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11011104, num 3960" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 2027520Sectors remaining 978944
+Downloaded raw image size 2027520 at speed 18000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11015064" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="79200" physical_partition_number="0" start_sector="11015064"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11015064, num 79200" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 40550400Sectors remaining 39501824Sectors remaining 38453248Sectors remaining 37404672Sectors remaining 36356096Sectors remaining 35307520Sectors remaining 34258944Sectors remaining 33210368Sectors remaining 32161792Sectors remaining 31113216Sectors remaining 30064640Sectors remaining 29016064Sectors remaining 27967488Sectors remaining 26918912Sectors remaining 25870336Sectors remaining 24821760Sectors remaining 23773184Sectors remaining 22724608Sectors remaining 21676032Sectors remaining 20627456Sectors remaining 19578880Sectors remaining 18530304Sectors remaining 17481728Sectors remaining 16433152Sectors remaining 15384576Sectors remaining 14336000Sectors remaining 13287424Sectors remaining 12238848Sectors remaining 11190272Sectors remaining 10141696Sectors remaining 9093120Sectors remaining 8044544Sectors remaining 6995968Sectors remaining 5947392Sectors remaining 4898816Sectors remaining 3850240Sectors remaining 2801664Sectors remaining 1753088Sectors remaining 704512
+Downloaded raw image size 40550400 at speed 18487 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094264" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11094264"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094264, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094272" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11094272"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094272, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094280" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11094280"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094280, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094288" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11094288"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094288, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094296" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11094296"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094296, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094304" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="16" physical_partition_number="0" start_sector="11094304"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094304, num 16" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 8192
+Downloaded raw image size 8192 at speed 470 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11094320" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="2440" physical_partition_number="0" start_sector="11094320"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11094320, num 2440" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 1249280Sectors remaining 200704
+Downloaded raw image size 1249280 at speed 19365 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11096760" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11096760"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11096760, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11096768" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="1072" physical_partition_number="0" start_sector="11096768"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11096768, num 1072" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 548864
+Downloaded raw image size 548864 at speed 16242 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11097840" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11097840"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11097840, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11097848" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11097848"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11097848, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11097856" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="600" physical_partition_number="0" start_sector="11097856"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11097856, num 600" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 307200
+Downloaded raw image size 307200 at speed 18750 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098456" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="48" physical_partition_number="0" start_sector="11098456"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098456, num 48" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 24576
+Downloaded raw image size 24576 at speed 1411 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098504" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098504"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098504, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098512" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098512"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098512, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098520" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098520"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098520, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098528" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098528"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098528, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098536" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098536"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098536, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098544" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098544"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098544, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098552" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098552"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098552, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098560" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098560"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098560, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098568" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="96" physical_partition_number="0" start_sector="11098568"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098568, num 96" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 49152
+Downloaded raw image size 49152 at speed 48000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098664" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098664"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098664, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098672" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098672"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098672, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098680" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098680"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098680, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098688" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098688"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098688, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098696" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098696"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098696, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098704" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098704"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098704, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098712" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="8" physical_partition_number="0" start_sector="11098712"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098712, num 8" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 4096
+Downloaded raw image size 4096 at speed 4000 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11098720" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+<?xml version="1.0" ?><data>
+<program SECTOR_SIZE_IN_BYTES="512" num_partition_sectors="432" physical_partition_number="0" start_sector="11098720"/>
+</data>
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="start 11098720, num 432" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="true" /></data>
+Sectors remaining 221184
+Downloaded raw image size 221184 at speed 12705 KB/s
+<?xml version="1.0" encoding="UTF-8" ?><data><log value="Finished sector address 11099152" /></data>
+<?xml version="1.0" encoding="UTF-8" ?><data><response value="ACK" rawmode="false" /></data>
+Status: 0 The operation completed successfully.
+

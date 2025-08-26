@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<data>
+<!-- 从超级恢复搬来的 -->
+<program SECTOR_SIZE_IN_BYTES="512" file_sector_offset="0" filename="Z5Q\Z5Q_3.5.1.img" label="boot" num_partition_sectors="65536" physical_partition_number="0" size_in_KB="32768.0" sparse="false" start_byte_hex="0xc18c000" start_sector="396384" />
+</data>
