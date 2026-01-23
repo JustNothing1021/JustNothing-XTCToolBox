@@ -96,7 +96,7 @@ def run_base_command(args:Union[str, list],
     sys.stdout.flush()
     sys.stderr.flush()
 
-    while t.isAlive(): "等待直到输出线程结束（真的等不了了也得等）"
+    while t.is_alive(): "等待直到输出线程结束（真的等不了了也得等）"
 
     return CommandOutput(rs(_stdout_sb), rs(_stderr_sb), returncode, pid)
 
@@ -128,9 +128,11 @@ def run_adb_shell_command(args:Union[list,str]="adb shell",
                                  shell=True,
                                  stdin=stdin,
                                  stdout=stdout,
-                                 stderr=stderr)
-    shell_obj.stdin.write("su -v\n".encode(coding))    # 正常应该秒回
-    shell_obj.stdin.write("exit\n".encode(coding))
+                                 stderr=stderr,
+                                 encoding=coding,
+                                 errors="ignore")
+    shell_obj.stdin.write("su -v\n")    # 正常应该秒回
+    shell_obj.stdin.write("exit\n")
 
     try:
         shell_obj.communicate(timeout=3)
@@ -139,12 +141,13 @@ def run_adb_shell_command(args:Union[list,str]="adb shell",
                                     stdin=stdin,
                                     stdout=stdout,
                                     stderr=stderr,
-                                    encoding=coding)
+                                    encoding=coding,
+                                    errors="ignore")
         shell_obj.stdin.write(str(str_shell_args)+"\n")
         shell_obj.stdin.write("exit\n") # 相信没有人会想卡在这对吧
         cmd_stdout,cmd_stderr = shell_obj.communicate()
         if show_output:print(rs(str(cmd_stdout)) + rs(str(cmd_stderr)))
-        return CommandOutput(cmd_stdout, cmd_stderr, shell_obj.returncode, shell_obj.pid)
+        return CommandOutput(cmd_stdout or "", cmd_stderr or "", shell_obj.returncode, shell_obj.pid)
     except subprocess.TimeoutExpired:
         console.print(warn_color+"shell命令超时,尝试以普通模式执行")
         output = run_base_command(args)
@@ -1583,7 +1586,7 @@ def extract_partition(port:str="COM5",
                                 stdin = sys.stdin,
                                 stdout = subprocess.PIPE,
                                 stderr = subprocess.PIPE,
-                                encoding="gbk",
+                                encoding="utf-8",
                                 bufsize=1,
                                 shell=True,
                                 errors=UnicodeDecodeError_Handle)

@@ -196,7 +196,7 @@ def magisk_patch(
     system_root=True,              # 强制开启rootfs(26000以下自动为True)
     show_output=False,
     extra=foo,
-) -> Union[StrOrBytesPath, bool]:
+) -> Tuple[StrOrBytesPath, bool]:
     #        cwd_old       is_ok
     INIT = "init"
 

@@ -1,0 +1,9 @@
+/res/bin/cache
+/res/data/log
+/res/data/crash_report
+/res/saves/
+port_trace.txt
+*.pyc
+
+*.pyo
+__pycache__/

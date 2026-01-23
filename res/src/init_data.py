@@ -446,7 +446,7 @@ tips["a_little_tip_teachers_day_special"] = "祝你的老师们教师节快乐�
 
 # 我才发现这里有一大堆bug，比如我的生日显示圣诞节快乐。。。。。
 # 因为之前没写所以现在补上了
-tips["a_little_tip_NoneColdWind_birthday_special"] = "今天是十三怀旧的生日！不说了，我得去和他好好友尽以"
+tips["a_little_tip_NoneColdWind_birthday_special"] = "今天是十三怀旧的生日！不说了，我得去和他好好友尽一下"
 tips["a_little_tip_SB1.0_birthday_special"]        = "今天是SB1.0的生日！请他吃God uses the VPN! (bushi)"
 tips["a_little_tip_JustNothing_birthday_special"]  = "今天是我的生日！（高兴）"
 tips["a_little_tip_PAQ_birthday_special"]          = "今天是PAQ的生日！（虽然已经毕业几年了但我不会忘的）"

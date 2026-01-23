@@ -61,7 +61,11 @@ def test():
 
     wait_for_device()
     console.print(info_color+"延迟5秒等待系统运行...")
-    time.sleep(5)
+    # time.sleep(5)
+    result = "0"
+    while result == "0":
+        result = getprop("sys.boot_completed").strip()
+        time.sleep(1)
     run_command("adb shell dumpsys battery unplug")
     run_command("adb shell wm density 200")
     pause("""在进行接下来的操作以前，需要帮忙操作一下

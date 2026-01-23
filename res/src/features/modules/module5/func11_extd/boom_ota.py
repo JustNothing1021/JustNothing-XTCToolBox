@@ -1,13 +1,18 @@
 from src.init_utils import *
+import urllib3
+from concurrent.futures import ThreadPoolExecutor
 
-
+proxies = {
+    "http": None,
+    "https": None,
+}
 
 def boom(base_url:str = "https://smartwatch.qiniucdn.com/ota_f_v2.0.5_t{}.zip",
          utc_range:Tuple[int, int] = (1722182400, 1722268800),
          max_thread_count:int = 8192,
          show_failed_output:bool = False):
     
-    global thread_count, threads, succeed_threads
+
     tmp_console = Console()
 
     progress = Progress(
@@ -15,24 +20,16 @@ def boom(base_url:str = "https://smartwatch.qiniucdn.com/ota_f_v2.0.5_t{}.zip",
                 console=tmp_console,
                 transient=False)
 
-
+    finished = 0
     thread_count = 0
-
-
-
-
-
-
     succeed_threads = []
-    threads = []
 
     def get_response(url:str):
-        global thread_count
+        nonlocal finished, thread_count, succeed_threads
         thread_count += 1
-        threads.append(url)
         while True:
             try:
-                response = requests.get(url)
+                response = requests.head(url, timeout=5, proxies=proxies)
                 if response.status_code != 404:
                     tmp_console.print(f"[#00f0f0]线程{url}返回[#0070F0]{response.status_code}[/]，成功")
                     succeed_threads.append(url)
@@ -40,13 +37,12 @@ def boom(base_url:str = "https://smartwatch.qiniucdn.com/ota_f_v2.0.5_t{}.zip",
                 else:
                     if show_failed_output:tmp_console.print(f"[#f00000]线程{url}返回[#F07000]{response.status_code}，失败")
                     break
-            except:
-                if show_failed_output:tmp_console.print(f"[#f0c000]线程{url}执行出错，重新执行")
+            except Exception as e:
+                if show_failed_output:tmp_console.print(f"[#f0c000]线程{url}执行出错[#F07000]\[{e.__class__.__name__}] <{str(e)}>[/]，重新执行")
+                time.sleep(0.01)
                 continue
-
         thread_count -= 1
-        threads.remove(url)
-
+        finished += 1
 
     tmp_console.print("[#F0F000]轰炸中...")
     utc = utc_range[0]
@@ -54,53 +50,32 @@ def boom(base_url:str = "https://smartwatch.qiniucdn.com/ota_f_v2.0.5_t{}.zip",
     t2 = progress.add_task("进度")
     t = progress.add_task("线程数")
 
+    threadpool = ThreadPoolExecutor(max_workers=max_thread_count)
 
+    update = True
+    def update_progress():
+        nonlocal update, thread_count, finished, utc
+        while update:
+            progress.update(t,total=max_thread_count,completed=thread_count,description=f"线程占用：{str(thread_count).rjust(4)}/{max_thread_count}")
+            progress.update(t2,total=utc_range[1] - utc_range[0],completed=finished,description=f"已完成：{str(finished).rjust(6)}/{utc - utc_range[0]}({utc_range[1] - utc_range[0]})")
+            time.sleep(0.05)
 
-
-    completed = 0
+    threading.Thread(target=update_progress).start()
 
     while utc <= utc_range[1]:
-
         if thread_count <= max_thread_count:
-            thread = threading.Thread(target=get_response,kwargs={"url": base_url.format(utc)})
-            thread.start()
-            completed += 1
+            threadpool.submit(get_response,base_url.format(utc))
             utc += 1
-        progress.update(t,total=max_thread_count,completed=thread_count,description=f"线程占用：{str(thread_count).rjust(4)}/{max_thread_count}")
-        progress.update(t2,total=utc_range[1] - utc_range[0],completed=utc-utc_range[0],description=f"已完成：{str(completed).rjust(6)}/{utc_range[1] - utc_range[0]}")
 
-    tmp_console.print("[#20F080]线程全部启动完成")
-    progress.remove_task(t)
-    progress.remove_task(t2)
-    progress.stop()
-    progress.start()
-    t = progress.add_task("线程数")
-    def update_alive_thread_count():
-        while thread_count >= 1:
-            progress.update(t,total=max_thread_count,completed=thread_count,description=f"剩余线程：{str(thread_count).rjust(4)}/{max_thread_count}")
-
-    threading.Thread(target=update_alive_thread_count).start()
-
-    try:
-        while True:
-            time.sleep(10)    
-            if threads != []:
-                console.print(Rule("仍然存活的线程"))
-                console.print("[#20F0F0]"+'\n'.join(threads),end="")
-            console.print(Rule("执行成功的线程"))
-            if succeed_threads == []:
-                console.print("[#F0F000]（暂无）")
-            else:
-                console.print("[#20F0F0]"+'\n'.join(succeed_threads),end="")
-            console.print(Rule())
-    except:
-        pass
-
+    threadpool.shutdown(wait=True)
+    for item in succeed_threads:
+        tmp_console.print(f"[#00F0A0]成功：{item}")
+    else:
+        tmp_console.print("[#F0A000]没有成功的线程...")
     progress.remove_task(t)
     progress.stop()
 
 
-        
 
 def main():
     try:
@@ -120,6 +95,5 @@ def main():
         console.print(success_color+"完成！")
         pause()
     except:
-        pass
-
+        progress.stop()
 

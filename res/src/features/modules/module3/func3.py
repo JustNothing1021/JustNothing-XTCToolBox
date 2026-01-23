@@ -7,7 +7,7 @@ class Partition(NamedTuple):
 
 
 def get_gpt(port:str="COM3") -> List[Partition]:
-    status, output = run_command(f"emmcdl -p {port} -f {COMMON_MBN_PATH} -gpt",return_type="statusoutput",show_output=False,encoding="gbk")
+    status, output = run_command(f"emmcdl -p {port} -f {COMMON_MBN_PATH} -gpt",return_type="statusoutput",show_output=False,encoding="utf-8")
     if status:
         console.print(err_color+"获取分区表失败...")
         try:
@@ -19,12 +19,19 @@ def get_gpt(port:str="COM3") -> List[Partition]:
     try:
         for line in output.splitlines():
             if "Partition Name:" in line:
+                l_new = line.split("Partition Name: ")[1].strip()
+                name = l_new.split(" ")[0]
+                l_new = l_new.split("Start LBA: ")[1].strip()
+                start = int(l_new.split(" ")[0])
+                l_new = l_new.split("Size in LBA: ")[1].strip()
+                size = int(l_new.split(" ")[0])
+
                 return_list.append(
                     Partition(
                         # 举例： 5. Partition Name: sbl1bak Start LBA: 394264 Size in LBA: 1024
-                        between(line,"Partition Name: "," ").strip(),
-                        int(between(line,"Start LBA: "," ").strip()),
-                        int(between(line,"Size in LBA: "," ").strip())
+                        name=name,
+                        startLBA=start,
+                        sizeInLBA=size
                     )
                 )
     except:

@@ -647,6 +647,9 @@ def main():
                 # 莫名其妙，就像自己是记忆共同但无法互相控制且截然不同的两个人
                 # 我写的代码都会有两种风格（比如写这行注释的我就喜欢f-string，另一个喜欢用格式化控制符）
                 # 这句注释也只是写给自己看的，大多数都是（就是闲的没事写的）
+
+
+                # 打卡，我甚至不记得我写过上面这行注释
                 
 
                 
@@ -659,14 +662,13 @@ def main():
                 check_file_flag.change_status(checkfiles)
                 show_percent_flag.change_status(showstartcompletedpercent)
 
-
-
     
             break
         gls = globals()
         for key in locals():
             gls[key] = locals()[key]
         return gls
+    
     except:
         console.print(err_color+"出错了！")
         raise

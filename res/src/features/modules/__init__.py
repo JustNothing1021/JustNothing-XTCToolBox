@@ -192,6 +192,14 @@ module_list = {
                 "imports": "src.features.modules.module3.func5",
                 "executes": "src.features.modules.module3.func5.main()"
             },
+
+            "func6": {
+                "name": "在9008下抓取xtcdata和bootlog",
+                "data": 6,
+                "desc": "你在新版本破解中VINFO-LK-FAILED了吗？什么？你没有？",
+                "imports": "src.features.modules.module3.func6",
+                "executes": "src.features.modules.module3.func6.main()"
+            },
         }
     },
 
